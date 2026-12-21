@@ -1,5 +1,31 @@
-﻿{
+{
   "project": "sar-toolkit",
   "version": "1.0.0-dev",
-  "status": "step0_initialized"
+  "status": "step1_passed",
+  "step1_chirp_range": {
+    "L": {
+      "res_m": 0.7495,
+      "f_beat_min_khz": 240.17,
+      "f_beat_max_khz": 421.63,
+      "max_abs_err_m": 0.0437,
+      "rms_err_m": 0.0268,
+      "pass": true
+    },
+    "P": {
+      "res_m": 2.4983,
+      "f_beat_min_khz": 72.05,
+      "f_beat_max_khz": 126.49,
+      "max_abs_err_m": 0.1444,
+      "rms_err_m": 0.086,
+      "pass": true
+    },
+    "X": {
+      "res_m": 0.7495,
+      "f_beat_min_khz": 240.17,
+      "f_beat_max_khz": 421.63,
+      "max_abs_err_m": 0.0437,
+      "rms_err_m": 0.0268,
+      "pass": true
+    }
+  }
 }
