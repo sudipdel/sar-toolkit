@@ -1,7 +1,7 @@
 {
   "project": "sar-toolkit",
   "version": "1.0.0-dev",
-  "status": "step3_passed",
+  "status": "step4_passed",
   "step1_chirp_range": {
     "L": {
       "res_m": 0.7495,
@@ -51,6 +51,16 @@
     "r0_meas_m": 246.2214,
     "r0_err_cm": 0.0,
     "rcm_m": 0.4565,
+    "pass": true
+  },
+  "step4_backprojection": {
+    "max_pos_err_m": 0.0,
+    "gr_fwhm_m": 1.212,
+    "gr_theory_m": 1.181,
+    "gr_pslr_db": -27.35,
+    "az_fwhm_m": 0.901,
+    "az_theory_m": 0.838,
+    "az_pslr_db": -13.39,
     "pass": true
   }
 }
