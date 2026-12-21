@@ -219,5 +219,15 @@
       "max_pos_err_m": 0.0
     },
     "gates_passed": true
+  },
+  "step08": {
+    "sqlite_db": "sql/runs.db",
+    "total_runs": 172,
+    "num_queries": 4,
+    "c_binary": "c/peak_finder.exe",
+    "c_zero_warnings": true,
+    "c_test_files": 10,
+    "c_max_idx_diff": 0,
+    "gates_passed": true
   }
 }
