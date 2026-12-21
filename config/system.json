@@ -1,0 +1,34 @@
+﻿{
+  "project": "sar-toolkit",
+  "version": "1.0.0-dev",
+  "seed": 42,
+  "c_mps": 299792458.0,
+  "receiver": "ideal",
+  "rf_profile": "default",
+  "ltspice_exe": "C:\\Users\\sudip\\AppData\\Local\\Programs\\ADI\\LTspice\\LTspice.exe",
+  "chirp": {
+    "duration_s": 0.001,
+    "fs_hz": 2000000.0
+  },
+  "bands": {
+    "L": { "fc_hz": 1300000000.0, "bw_hz": 200000000.0 },
+    "P": { "fc_hz": 400000000.0,  "bw_hz": 60000000.0  },
+    "X": { "fc_hz": 10000000000.0,"bw_hz": 200000000.0 }
+  },
+  "platforms": {
+    "drone": { "speed_mps": 20.0, "altitude_m": 100.0, "ground_range_min_m": 150.0, "ground_range_max_m": 300.0, "aperture_len_m": 30.0, "pulse_spacing_m": 0.05 },
+    "truck": { "speed_mps": 10.0, "altitude_m": 2.0,   "ground_range_min_m": 150.0, "ground_range_max_m": 300.0, "aperture_len_m": 30.0, "pulse_spacing_m": 0.05 }
+  },
+  "scene": {
+    "patch_size_m": 40.0,
+    "pixel_size_m": 0.25
+  },
+  "receiver_model": {
+    "scale_v_per_unit": 0.001,
+    "lpf_cutoff_hz": 600000.0,
+    "gain_linear": 10.0,
+    "supply_rail_v": 5.0,
+    "adc_bits": 12,
+    "dc_offset_v": 0.0
+  }
+}

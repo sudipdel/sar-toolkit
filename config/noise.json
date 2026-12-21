@@ -1,0 +1,9 @@
+﻿{
+  "temp_k": 290.0,
+  "stages": {
+    "lna":    { "gain_db": 20.0, "nf_db": 1.5 },
+    "mixer":  { "gain_db": -6.0, "nf_db": 7.0 },
+    "if_amp": { "gain_db": 20.0, "nf_db": 4.0 }
+  },
+  "friis_total_nf_db": null
+}

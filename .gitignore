@@ -1,0 +1,13 @@
+﻿__pycache__/
+*.pyc
+.venv/
+*.exe
+*.dll
+*.so
+*.o
+*.raw
+*.op.raw
+*.log
+*.net
+circuits/tmp_pwl/
+.DS_Store
