@@ -1,7 +1,7 @@
 {
   "project": "sar-toolkit",
   "version": "1.0.0-dev",
-  "status": "step1_passed",
+  "status": "step2_passed",
   "step1_chirp_range": {
     "L": {
       "res_m": 0.7495,
@@ -27,5 +27,18 @@
       "rms_err_m": 0.0268,
       "pass": true
     }
+  },
+  "step2_range_compression": {
+    "rect_fwhm_m": 0.6624,
+    "rect_theory_fwhm_m": 0.664,
+    "rect_width_diff_pct": 0.25,
+    "rect_pslr_db": -13.3,
+    "rect_islr_db": -9.92,
+    "hann_fwhm_m": 1.0784,
+    "hann_pslr_db": -28.0,
+    "hann_islr_db": -29.79,
+    "err_20db_m": -0.0052,
+    "det_rate_10db_pct": 100.0,
+    "pass": true
   }
 }
