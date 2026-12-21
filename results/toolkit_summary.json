@@ -1,7 +1,7 @@
 {
   "project": "sar-toolkit",
   "version": "1.0.0-dev",
-  "status": "step2_passed",
+  "status": "step3_passed",
   "step1_chirp_range": {
     "L": {
       "res_m": 0.7495,
@@ -39,6 +39,18 @@
     "hann_islr_db": -29.79,
     "err_20db_m": -0.0052,
     "det_rate_10db_pct": 100.0,
+    "pass": true
+  },
+  "step3_platform_echoes": {
+    "n_pulses": 601,
+    "aperture_len_m": 30.0,
+    "dx_m": 0.05,
+    "prf_hz": 400.0,
+    "nyquist_ok": true,
+    "r0_hand_m": 246.2214,
+    "r0_meas_m": 246.2214,
+    "r0_err_cm": 0.0,
+    "rcm_m": 0.4565,
     "pass": true
   }
 }
