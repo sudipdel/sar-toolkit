@@ -111,5 +111,74 @@
       }
     },
     "gates_passed": true
+  },
+  "step06": {
+    "band": "L",
+    "lambda_cm": 23.061,
+    "n_trials": 20,
+    "drop_3db_lam": 0.0642,
+    "drop_3db_cm": 1.481,
+    "theory_3db_lam": 0.0661,
+    "theory_3db_cm": 1.525,
+    "sweep": [
+      {
+        "sigma_lam": 0.0,
+        "sigma_cm": 0.0,
+        "mean_peak_db": 0.0,
+        "std_db": 0.0,
+        "theory_db": 0.0
+      },
+      {
+        "sigma_lam": 0.03,
+        "sigma_cm": 0.692,
+        "mean_peak_db": -0.62,
+        "std_db": 0.03,
+        "theory_db": -0.62
+      },
+      {
+        "sigma_lam": 0.06,
+        "sigma_cm": 1.384,
+        "mean_peak_db": -2.53,
+        "std_db": 0.1,
+        "theory_db": -2.47
+      },
+      {
+        "sigma_lam": 0.1,
+        "sigma_cm": 2.306,
+        "mean_peak_db": -6.98,
+        "std_db": 0.45,
+        "theory_db": -6.86
+      },
+      {
+        "sigma_lam": 0.2,
+        "sigma_cm": 4.612,
+        "mean_peak_db": -21.59,
+        "std_db": 1.91,
+        "theory_db": -27.43
+      },
+      {
+        "sigma_lam": 0.5,
+        "sigma_cm": 11.53,
+        "mean_peak_db": -21.97,
+        "std_db": 1.48,
+        "theory_db": -60.0
+      },
+      {
+        "sigma_lam": 1.0,
+        "sigma_cm": 23.061,
+        "mean_peak_db": -22.47,
+        "std_db": 1.3,
+        "theory_db": -60.0
+      },
+      {
+        "sigma_lam": 2.0,
+        "sigma_cm": 46.122,
+        "mean_peak_db": -21.38,
+        "std_db": 1.21,
+        "theory_db": -60.0
+      }
+    ],
+    "rf_jitter_coupled": null,
+    "gates_passed": true
   }
 }
