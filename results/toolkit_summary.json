@@ -180,5 +180,44 @@
     ],
     "rf_jitter_coupled": null,
     "gates_passed": true
+  },
+  "step07": {
+    "drone": {
+      "H_m": 100.0,
+      "v_mps": 20.0,
+      "L_ap_m": 30.0,
+      "dx_cm": 5.0,
+      "prf_hz": 400.0,
+      "n_pulses": 601,
+      "R0_m": 246.2214,
+      "grazing_deg": 23.9625,
+      "shadow_3m_m": 6.75,
+      "gr_fwhm_m": 1.1795,
+      "gr_theory_m": 1.181,
+      "gr_diff_pct": 0.1285,
+      "az_fwhm_m": 0.8369,
+      "az_theory_m": 0.8385,
+      "az_diff_pct": 0.1856,
+      "max_pos_err_m": 0.0
+    },
+    "truck": {
+      "H_m": 2.0,
+      "v_mps": 10.0,
+      "L_ap_m": 30.0,
+      "dx_cm": 5.0,
+      "prf_hz": 200.0,
+      "n_pulses": 601,
+      "R0_m": 225.0089,
+      "grazing_deg": 0.5093,
+      "shadow_3m_m": 337.5,
+      "gr_fwhm_m": 1.0779,
+      "gr_theory_m": 1.0793,
+      "gr_diff_pct": 0.1279,
+      "az_fwhm_m": 0.7648,
+      "az_theory_m": 0.7662,
+      "az_diff_pct": 0.188,
+      "max_pos_err_m": 0.0
+    },
+    "gates_passed": true
   }
 }
