@@ -62,5 +62,54 @@
     "az_theory_m": 0.838,
     "az_pslr_db": -13.39,
     "pass": true
+  },
+  "step05": {
+    "n_trials": 30,
+    "rng_seed": 47,
+    "open_snr_db": 24.0,
+    "det_thresh_db": 10.0,
+    "assumed_model": "Representative ITU-R P.833 two-way loss trend + synthetic land-cover scene",
+    "bands": {
+      "P": {
+        "fc_ghz": 0.4,
+        "bw_mhz": 60.0,
+        "loss_db_assumed": 2.5,
+        "clutter_boost_db": 0.5,
+        "res_gr_m": 2.731,
+        "res_az_m": 3.093,
+        "open_scr_mean_db": 18.7,
+        "open_pd_pct": 100.0,
+        "canopy_scr_mean_db": 18.23,
+        "canopy_pd_pct": 100.0,
+        "canopy_scr_std_db": 0.28
+      },
+      "L": {
+        "fc_ghz": 1.3,
+        "bw_mhz": 200.0,
+        "loss_db_assumed": 11.0,
+        "clutter_boost_db": 2.5,
+        "res_gr_m": 0.819,
+        "res_az_m": 0.952,
+        "open_scr_mean_db": 23.81,
+        "open_pd_pct": 100.0,
+        "canopy_scr_mean_db": 12.36,
+        "canopy_pd_pct": 100.0,
+        "canopy_scr_std_db": 0.98
+      },
+      "X": {
+        "fc_ghz": 10.0,
+        "bw_mhz": 200.0,
+        "loss_db_assumed": 28.0,
+        "clutter_boost_db": 5.0,
+        "res_gr_m": 0.819,
+        "res_az_m": 0.124,
+        "open_scr_mean_db": 23.91,
+        "open_pd_pct": 100.0,
+        "canopy_scr_mean_db": 5.44,
+        "canopy_pd_pct": 0.0,
+        "canopy_scr_std_db": 1.58
+      }
+    },
+    "gates_passed": true
   }
 }
