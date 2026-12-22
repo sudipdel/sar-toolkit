@@ -243,5 +243,22 @@
     "sweep_20_max_err_pct": 0.708,
     "sweep_total_s": 91.5,
     "db_rows_step09": 20
+  },
+  "step10_receiver_model": {
+    "lpf_fc_nom_kHz": 602.6,
+    "lpf_fc_plus5pct_kHz": 549.5,
+    "passband_gain_dB": 18.85,
+    "bypass_max_diff": 0.0,
+    "tone_300kHz_err_pct": 0.0,
+    "ten_pulse_passed": "10/10",
+    "ten_pulse_max_rms_pct": 0.196,
+    "rail_clip_V": [
+      -1.54,
+      2.07
+    ],
+    "adc_12bit_sqnr_dB": 73.1,
+    "adc_14bit_sqnr_dB": 85.2,
+    "datalink_if_filter_snr_dB": 44.8,
+    "datalink_unmit_h2_snr_dB": 8.6
   }
 }
