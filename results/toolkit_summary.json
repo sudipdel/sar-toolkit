@@ -229,5 +229,19 @@
     "c_test_files": 10,
     "c_max_idx_diff": 0,
     "gates_passed": true
+  },
+  "step09_qucs": {
+    "simulator": "Qucs-S 26.2.0 / Ngspice-47",
+    "friis_nf_dB": 2.3656,
+    "lna_gain_dB": 19.83,
+    "lpf_passband_dB": 18.11,
+    "lpf_fc_nom_kHz": 133.4,
+    "lpf_fc_plus5pct_kHz": 118.9,
+    "lpf_rej_1MHz_dB": 61.4,
+    "single_pulse_50us_kHz": 50.05,
+    "sweep_20_passed": "20/20",
+    "sweep_20_max_err_pct": 0.708,
+    "sweep_total_s": 91.5,
+    "db_rows_step09": 20
   }
 }

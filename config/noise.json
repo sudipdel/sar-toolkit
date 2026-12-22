@@ -1,9 +1,27 @@
-﻿{
-  "temp_k": 290.0,
-  "stages": {
-    "lna":    { "gain_db": 20.0, "nf_db": 1.5 },
-    "mixer":  { "gain_db": -6.0, "nf_db": 7.0 },
-    "if_amp": { "gain_db": 20.0, "nf_db": 4.0 }
-  },
-  "friis_total_nf_db": null
+{
+  "stages": [
+    {
+      "name": "LNA",
+      "gain_dB": 20.0,
+      "nf_dB": 2.0
+    },
+    {
+      "name": "Mixer",
+      "gain_dB": -6.0,
+      "nf_dB": 8.0
+    },
+    {
+      "name": "IF_Amp",
+      "gain_dB": 20.0,
+      "nf_dB": 5.0
+    }
+  ],
+  "F_total_linear": 1.724071,
+  "NF_total_dB": 2.3656,
+  "NF_hand_check_dB": 2.366,
+  "hand_check_err_dB": 0.00045,
+  "temp_K": 290.0,
+  "if_bw_Hz": 180000.0,
+  "thermal_noise_floor_dBm": -119.057,
+  "note": "Friis cascade for scaled IF receiver validation (Qucs-S 26.2 / Ngspice)."
 }
