@@ -11,3 +11,13 @@
 *.net
 circuits/tmp_pwl/
 .DS_Store
+
+# Ngspice scratch outputs & temp netlists
+circuits/*.dat
+circuits/*.dat.ngspice
+circuits/*.inc
+circuits/*.pwl
+circuits/*_tmp.cir
+circuits/step09_ac_*.cir
+circuits/step09_tran_1pulse.cir
+circuits/step10_*.cir
