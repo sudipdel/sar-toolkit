@@ -268,5 +268,28 @@
     "max_peak_diff_dB": 0.008,
     "max_pos_diff_px": 0.0,
     "passed": true
+  },
+  "step12_ab_sweeps": {
+    "lpf_far_drop_dB": {
+      "250kHz": -10.48,
+      "602kHz": -0.73,
+      "1200kHz": -0.13
+    },
+    "foliage_20seed_pd_pct": {
+      "P": {
+        "ver_a": 100.0,
+        "ver_b": 100.0
+      },
+      "L": {
+        "ver_a": 90.0,
+        "ver_b": 45.0
+      },
+      "X": {
+        "ver_a": 0.0,
+        "ver_b": 0.0
+      }
+    },
+    "drone_detected": 3,
+    "truck_detected": 1
   }
 }
