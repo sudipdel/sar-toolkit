@@ -260,5 +260,13 @@
     "adc_14bit_sqnr_dB": 85.2,
     "datalink_if_filter_snr_dB": 44.8,
     "datalink_unmit_h2_snr_dB": 8.6
+  },
+  "step11_circuit_in_loop": {
+    "n_pulses": 128,
+    "coupling_mode": "standalone (0 deg jitter)",
+    "ngspice_total_s": 11.0,
+    "max_peak_diff_dB": 0.008,
+    "max_pos_diff_px": 0.0,
+    "passed": true
   }
 }
