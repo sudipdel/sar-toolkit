@@ -26,18 +26,23 @@ End-to-end simulated L/P/X-band FMCW Synthetic Aperture Radar (SAR) toolkit comb
 ## Key Visuals
 
 [results/step09_friis_qucs.png]
+
 *Step 9: Qucs-S 26.2 / Ngspice-47 hand-built NMOS cascade — AC + 5% corner, steady beat, FFT (50.05 kHz, 0.10% err), and 20-delay sweep (20/20 PASS).*
 
 [results/step10_receiver_model.png]
+
 *Step 10: Scaled 602.6 kHz 4th-order Butterworth IF section, 10-pulse Ngspice match (max 0.20%), NMOS soft-compression vs hard clipping, and V1 data-link BER impact.*
 
-[results/step11_circuit_in_loop.png]
+![](results/step11_circuit_in_loop.png)
+
 *Step 11: 128-pulse L-band SAR showcase — Ideal vs receiver_model.py vs real Ngspice (128/128 PASS, max Δ = 0.01 dB, Δpx = 0.00).*
 
-[results/step12_version_a_vs_b.png]
+![](results/step12_version_a_vs_b.png)
+
 *Step 12: Version A vs Version B sweeps across LPF cutoff, amplifier gain, rail clipping, and V1 data-link BER (12-bit echo packets).*
 
-[results/step12_drone_truck_obstacles.png]
+![](results/step12_drone_truck_obstacles.png)
+
 *Step 12 Bonus: Multi-object obstacle visibility (geometric shadow + analytical Version B SNR) — Drone 3/4 detected vs Truck 1/4 detected.*
 
 ## Quickstart
